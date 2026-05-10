@@ -1,0 +1,25 @@
+{
+  "name": "app-login",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emanuelefraga/app-login.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/emanuelefraga/app-login/issues"
+  },
+  "homepage": "https://github.com/emanuelefraga/app-login#readme",
+  "dependencies": {
+   "mocha": "^11.7.5",
+   "test": "^3.3.0"
+  }
+}
